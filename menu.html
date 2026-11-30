@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<!-- Declara que este arquivo é HTML5, o padrão atual da web -->
+<html lang="pt-BR">
+<head>
+    <!-- Informações sobre a página. Não aparecem na tela. -->
+    <meta charset="UTF-8">
+    <!-- Faz o site se adaptar ao tamanho da tela (celular, tablet, computador) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da aba do navegador e descrição do site -->
+    <title>3 Tambores | Barrel Racing</title>
+    <meta name="description" content="3 Tambores: conheça o barrel racing, a modalidade do rodeio em que cavalo e cavaleiro disputam o melhor tempo nos três tambores.">
+
+    <!-- Bootstrap: biblioteca pronta de estilos, usada para a navbar e as colunas -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts: carrega a fonte Montserrat usada no site -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS do projeto: deve estar na mesma pasta deste arquivo -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ==========
+         Barra do topo com logo e menu. Fica fixa ao rolar a página. -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+
+            <!-- Logo e nome da marca. Clicar aqui volta ao topo da página.
+                 Para trocar o logo, mude o caminho dentro de src. -->
+            <a class="navbar-brand logo" href="#">
+                <img src="imagens/logo.png.png" alt="Logo 3 Tambores">
+                <span>3 TAMBORES</span>
+            </a>
+
+            <!-- Botão de três traços, que só aparece no celular.
+                 Ao clicar, abre ou fecha o menu. -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Links do menu. Estão com # por enquanto, então clicar rola para a seção
+                 ou para o topo. Para ligar a outra página, troque o # pelo nome do arquivo. -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Tambores</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Shows</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- main: conteúdo principal da página. Tudo o que é "corpo" do site fica aqui dentro. -->
+    <main>
+
+        <!-- ========== HERO ==========
+             Primeira tela do site, com foto de fundo, título e botões. -->
+        <section class="hero" id="inicio">
+
+            <!-- Foto de fundo que ocupa a tela inteira -->
+            <img class="hero-img" src="imagens/imagem1.png" alt="Cavaleira fazendo uma curva fechada em um barril durante uma prova de barrel racing">
+
+            <!-- container: centraliza o conteúdo e cria margens laterais -->
+            <div class="container">
+                <div class="hero-conteudo">
+
+                    <!-- Frase pequena acima do título -->
+                    <p class="hero-tag reveal">Barrel racing • Esporte do rodeio</p>
+
+                    <!-- Título principal. A parte em <span> fica vermelha por causa do CSS. -->
+                    <h1 class="reveal">3 Tambores <span>Entre na arena</span></h1>
+
+                    <!-- Parágrafo de apresentação -->
+                    <p class="lead reveal">
+                        Velocidade, precisão e uma dupla que treina junta. Conheça a modalidade
+                        que transforma cavalo e cavaleiro em uma equipe só.
+                    </p>
+
+                    <!-- Botões. "Conheça a história" leva para sobre.html, que precisa estar na mesma pasta.
+                         "Ver shows" rola até a seção de shows. -->
+                    <div class="hero-botoes reveal">
+                        <a class="btn-tambor" href="sobre.html">Conheça a história</a>
+                        <a class="btn-contorno" href="#shows">Ver shows</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========== SOBRE ==========
+             Seção com uma foto de um lado e texto do outro. -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <!-- sobre-grid: organiza foto e texto lado a lado no computador
+                     e um embaixo do outro no celular -->
+                <div class="sobre-grid">
+
+                    <!-- Foto da seção -->
+                    <div class="media reveal">
+                        <img src="imagens/imagem2.png" alt="Cavalo e cavaleiro em alta velocidade durante uma prova de barrel racing">
+                    </div>
+
+                    <div class="sobre-texto reveal">
+                        <!-- Etiqueta pequena e dourada acima do título -->
+                        <span class="etiqueta">Quem somos</span>
+
+                        <h2>Três barris, uma corrida contra o relógio</h2>
+
+                        <p>
+                            No barrel racing, o cavaleiro percorre um trajeto em formato de trevo ao redor de três
+                            tambores. Vence quem completa o percurso no menor tempo, sem derrubar nenhum barril.
+                        </p>
+                        <p>
+                            O nome do nosso grupo vem justamente desses três tambores. Cada volta exige confiança,
+                            treino constante e uma comunicação silenciosa entre cavalo e cavaleiro.
+                        </p>
+
+                        <!-- Citação em destaque, com barra dourada à esquerda -->
+                        <blockquote class="destaque">
+                            "Cada segundo conta, e cada curva exige confiança entre cavalo e cavaleiro."
+                        </blockquote>
+
+                        <!-- Botão que leva para a página sobre.html -->
+                        <a class="btn-tambor" href="sobre.html">Saiba mais</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========== OS TRÊS TAMBORES ==========
+             Três cards, um para cada tambor do percurso.
+             section-escura: fundo um pouco mais claro que o restante do site. -->
+        <section class="section section-escura" id="tambores">
+            <div class="container">
+
+                <!-- Título centralizado da seção -->
+                <div class="section-titulo reveal">
+                    <span>Percurso</span>
+                    <h2>Os três tambores</h2>
+                </div>
+
+                <!-- tambores-grid: deixa os três cards lado a lado -->
+                <div class="tambores-grid">
+
+                    <!-- TAMBOR 01 -->
+                    <article class="tambor-card reveal">
+                        <!-- Foto do tambor 1 -->
+                        <div class="media">
+                            <img src="imagens/imagem3.png" alt="Cavalo fazendo a primeira curva ao redor do tambor">
+                        </div>
+                        <div class="tambor-info">
+                            <!-- Número do tambor -->
+                            <span class="tambor-numero">01</span>
+                            <h3>A primeira curva</h3>
+                            <p>
+                                O cavalo ganha velocidade na reta de entrada e faz a primeira virada fechada.
+                                É aqui que o ritmo do percurso começa a ser definido.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- TAMBOR 02 -->
+                    <article class="tambor-card reveal">
+                        <div class="media">
+                            <img src="imagens/imagem4.png" alt="Cavalo fazendo a curva do segundo tambor">
+                        </div>
+                        <div class="tambor-info">
+                            <span class="tambor-numero">02</span>
+                            <h3>A curva decisiva</h3>
+                            <p>
+                                O segundo tambor exige equilíbrio e mudança rápida de direção.
+                                Um erro aqui costuma custar mais tempo do que qualquer outro.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- TAMBOR 03 -->
+                    <article class="tambor-card reveal">
+                        <div class="media">
+                            <img src="imagens/imagem5.png" alt="Cavalo fazendo a última curva e voltando para a reta de chegada">
+                        </div>
+                        <div class="tambor-info">
+                            <span class="tambor-numero">03</span>
+                            <h3>O retorno</h3>
+                            <p>
+                                Depois do terceiro tambor, o cavalo acelera na reta final.
+                                O cronômetro para quando o cavaleiro cruza a linha de chegada.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ========== SHOWS ==========
+             Lista de shows. Cada item tem data, nome, local e botão de ingressos. -->
+        <section class="section" id="shows">
+            <div class="container">
+
+                <div class="section-titulo reveal">
+                    <span>Agenda</span>
+                    <h2>Próximos shows</h2>
+                </div>
+
+                <!-- ul: lista. Cada <li> é um show. -->
+                <ul class="shows-lista">
+
+                    <!-- SHOW 01 -->
+                    <li class="show-item reveal">
+                        <!-- Bloco com o dia e o mês. Troque pela data real. -->
+                        <div class="show-data">
+                            <strong>05</strong>
+                            <small>DEZ</small>
+                        </div>
+                        <div>
+                            <h3>Etapa de Barrel Racing</h3>
+                            <p>Arena Principal | 19h</p>
+                        </div>
+                        <!-- Botão de ingressos. Troque o # pelo link da venda quando tiver. -->
+                        <a class="btn-contorno" href="#">Ingressos</a>
+                    </li>
+
+                    <!-- SHOW 02 -->
+                    <li class="show-item reveal">
+                        <div class="show-data">
+                            <strong>19</strong>
+                            <small>DEZ</small>
+                        </div>
+                        <div>
+                            <h3>Copa dos Três Tambores</h3>
+                            <p>Parque de Exposições | 14h</p>
+                        </div>
+                        <a class="btn-contorno" href="#">Ingressos</a>
+                    </li>
+
+                    <!-- SHOW 03 -->
+                    <li class="show-item reveal">
+                        <div class="show-data">
+                            <strong>10</strong>
+                            <small>JAN</small>
+                        </div>
+                        <div>
+                            <h3>Final da temporada</h3>
+                            <p>Arena Principal | 20h</p>
+                        </div>
+                        <a class="btn-contorno" href="#">Ingressos</a>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- ========== CONTATO ==========
+             Dados para falar com a equipe. Troque pelos dados reais. -->
+        <section class="section section-escura" id="contato">
+            <div class="container">
+
+                <div class="section-titulo reveal">
+                    <span>Fale conosco</span>
+                    <h2>Contato</h2>
+                </div>
+
+                <div class="contato-grid">
+
+                    <div class="contato-item reveal">
+                        <div class="icone" aria-hidden="true">📍</div>
+                        <h3>Endereço</h3>
+                        <p>Rua da Arena, 123<br>Cidade - UF</p>
+                    </div>
+
+                    <div class="contato-item reveal">
+                        <div class="icone" aria-hidden="true">📞</div>
+                        <h3>Telefone</h3>
+                        <p>(00) 00000-0000</p>
+                    </div>
+
+                    <div class="contato-item reveal">
+                        <div class="icone" aria-hidden="true">✉️</div>
+                        <h3>E-mail</h3>
+                        <p>contato@3tambores.com.br</p>
+                    </div>
+
+                </div>
+
+                <!-- Links das redes sociais. Troque o # pelo endereço de cada rede. -->
+                <div class="redes reveal">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="YouTube">YT</a>
+                    <a href="#" aria-label="WhatsApp">WA</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ========== RODAPÉ ==========
+         Parte de baixo da página. O ano é preenchido automaticamente pelo JavaScript. -->
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; <span id="ano">2026</span> 3 Tambores. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <!-- ========== SCRIPTS ==========
+         Ficam no fim do body para a página carregar antes deles. -->
+
+    <!-- Bootstrap JS: faz o botão do menu do celular funcionar -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript do projeto: pequenas funções do site -->
+    <script>
+        // Espera o HTML carregar completamente antes de rodar o código
+        document.addEventListener('DOMContentLoaded', function () {
+
+            // 1. Coloca o ano atual no rodapé
+            var anoEl = document.getElementById('ano');
+            if (anoEl) {
+                anoEl.textContent = new Date().getFullYear();
+            }
+
+            // 2. Impede que links com # recarreguem a página
+            document.querySelectorAll('a[href="#"]').forEach(function (link) {
+                link.addEventListener('click', function (evento) {
+                    evento.preventDefault();
+                });
+            });
+
+            // 3. No celular, fecha o menu depois de clicar em um link
+            var menu = document.getElementById('menu');
+            var botaoMenu = document.querySelector('.navbar-toggler');
+            if (menu && botaoMenu) {
+                document.querySelectorAll('#menu .nav-link').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        if (menu.classList.contains('show')) {
+                            botaoMenu.click();
+                        }
+                    });
+                });
+            }
+
+            // 4. Adiciona fundo à navbar quando a página é rolada
+            var navbar = document.getElementById('navbar');
+            if (navbar) {
+                var atualizarNavbar = function () {
+                    navbar.classList.toggle('rolado', window.scrollY > 50);
+                };
+                atualizarNavbar();
+                window.addEventListener('scroll', atualizarNavbar, { passive: true });
+            }
+
+            // 5. Faz os elementos com a classe "reveal" aparecerem ao entrar na tela
+            var itensAnimados = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                var observador = new IntersectionObserver(function (entradas, obs) {
+                    entradas.forEach(function (entrada) {
+                        if (entrada.isIntersecting) {
+                            entrada.target.classList.add('visivel');
+                            obs.unobserve(entrada.target);
+                        }
+                    });
+                }, { threshold: 0.15 });
+                itensAnimados.forEach(function (item) { observador.observe(item); });
+            } else {
+                // Navegadores antigos: mostra tudo de uma vez
+                itensAnimados.forEach(function (item) { item.classList.add('visivel'); });
+            }
+
+            // 6. Se uma imagem não existir na pasta, esconde ela
+            //    e deixa o fundo colorido do CSS aparecer no lugar
+            document.querySelectorAll('img').forEach(function (img) {
+                var esconder = function () { img.classList.add('sem-imagem'); };
+                img.addEventListener('error', esconder);
+                if (img.complete && img.naturalWidth === 0) {
+                    esconder();
+                }
+            });
+
+        });
+    </script>
+
+</body>
+</html>
