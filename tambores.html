@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Os Três Tambores</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #211a16;
+        color: #f1e8dc;
+      }
+
+      .navbar {
+        background-color: #160f0c;
+      }
+
+      .topo {
+        background: linear-gradient(135deg, #382318, #75452d);
+        padding: 80px 20px;
+        text-align: center;
+      }
+
+      .topo h1 {
+        font-size: 48px;
+        font-weight: bold;
+      }
+
+      .topo p {
+        color: #e0c5a8;
+      }
+
+      .titulo {
+        color: #d5a477;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+
+      .card-tambor {
+        background-color: #30231c;
+        border: 1px solid #63432e;
+        border-radius: 12px;
+        padding: 25px;
+        height: 100%;
+        transition: 0.3s;
+      }
+
+      .card-tambor:hover {
+        transform: translateY(-5px);
+        background-color: #3b2a20;
+      }
+
+      .card-tambor h3 {
+        color: #d5a477;
+        font-size: 21px;
+      }
+
+      .card-tambor p {
+        color: #e0d5c9;
+      }
+
+      .numero {
+        color: #c18b5b;
+        font-size: 35px;
+        font-weight: bold;
+      }
+
+      .percurso {
+        background-color: #382318;
+        padding: 40px;
+        border-radius: 15px;
+      }
+
+      .regra {
+        border-left: 4px solid #c18b5b;
+        padding: 15px 20px;
+        background-color: #30231c;
+        margin-bottom: 15px;
+        border-radius: 5px;
+      }
+
+      footer {
+        background-color: #160f0c;
+        color: #c9b8a6;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="inicio.html">Início</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="sobre.html">Sobre</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="tambores.html">Tambores</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CAPA -->
+    <header class="topo">
+      <p class="text-uppercase">Conheça a prova</p>
+
+      <h1>OS TRÊS TAMBORES</h1>
+
+      <p class="lead">
+        Entenda o percurso, as regras e os desafios da modalidade.
+      </p>
+    </header>
+
+    <main class="container py-5">
+      <!-- COMO FUNCIONA -->
+      <section class="mb-5">
+        <h2 class="titulo">Como funciona a prova?</h2>
+
+        <p>
+          A prova dos Três Tambores é uma competição equestre em que o conjunto
+          formado por cavalo e competidor precisa contornar três tambores
+          organizados em um percurso específico.
+        </p>
+
+        <p>
+          O objetivo é completar o trajeto no menor tempo possível, realizando
+          curvas precisas e mantendo o controle do cavalo.
+        </p>
+      </section>
+
+      <!-- ETAPAS -->
+      <section class="mb-5">
+        <h2 class="titulo text-center">As etapas do percurso</h2>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card-tambor">
+              <div class="numero">01</div>
+              <h3>Primeiro tambor</h3>
+              <p>
+                O conjunto inicia o percurso e realiza a primeira curva ao redor
+                do tambor.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card-tambor">
+              <div class="numero">02</div>
+              <h3>Segundo tambor</h3>
+              <p>
+                Após a primeira curva, o competidor segue para contornar o
+                segundo tambor.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card-tambor">
+              <div class="numero">03</div>
+              <h3>Terceiro tambor</h3>
+              <p>
+                O conjunto realiza a última curva e segue em direção à linha de
+                chegada.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERCURSO -->
+      <section class="percurso mb-5">
+        <h2 class="titulo">O desenho do percurso</h2>
+
+        <p>
+          Os tambores são posicionados em formato triangular, formando um
+          desenho conhecido como padrão de trevo. O competidor deve contornar os
+          três tambores seguindo a sequência determinada pelo regulamento.
+        </p>
+
+        <p>
+          A organização do espaço e as distâncias entre os tambores devem
+          respeitar as regras da competição.
+        </p>
+      </section>
+
+      <!-- REGRAS -->
+      <section class="mb-5">
+        <h2 class="titulo">Principais regras</h2>
+
+        <div class="regra">
+          <h5>Tempo</h5>
+          <p>Vence quem completar o percurso válido no menor tempo.</p>
+        </div>
+
+        <div class="regra">
+          <h5>Tambores derrubados</h5>
+          <p>
+            Derrubar um tambor gera penalidade de tempo, conforme o regulamento
+            da competição.
+          </p>
+        </div>
+
+        <div class="regra">
+          <h5>Percurso correto</h5>
+          <p>
+            O competidor precisa seguir o trajeto estabelecido pelas regras da
+            prova.
+          </p>
+        </div>
+
+        <div class="regra">
+          <h5>Bem-estar animal</h5>
+          <p>
+            O cavalo deve receber cuidados adequados, treinamento responsável e
+            condições seguras para participar.
+          </p>
+        </div>
+      </section>
+
+      <!-- RESULTADO -->
+      <section class="text-center py-4">
+        <h2 class="titulo">O que determina um bom resultado?</h2>
+
+        <p>
+          Um bom desempenho depende da combinação entre velocidade, equilíbrio,
+          precisão, treinamento e confiança entre cavalo e competidor.
+        </p>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="text-center py-4 mt-5">
+      <p class="mb-0">© 2026 - 3 Tambores</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
