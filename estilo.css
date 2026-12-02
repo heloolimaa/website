@@ -684,3 +684,19 @@ p {
         transform: none;
     }
 }
+.btn-voltar {
+    display: inline-block;
+    background-color: #75452D;
+    color: #F3E8D5;
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #382318;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fauna e Flora | Natureza Brasileira</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Fontes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --verde: #244b35;
+        --verde-claro: #60845a;
+        --bege: #f3f0e5;
+        --areia: #d6b887;
+        --texto: #29352c;
+      }
+
+      * {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background-color: var(--bege);
+        color: var(--texto);
+        font-family: "DM Sans", sans-serif;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Playfair Display", serif;
+      }
+
+      .navbar {
+        background-color: var(--verde);
+        padding: 35px 0;
+      }
+
+      .navbar-brand {
+        color: white;
+        font-family: "Playfair Display", serif;
+        font-size: 25px;
+        font-weight: bold;
+      }
+
+      .navbar-brand:hover,
+      .nav-link:hover {
+        color: var(--areia);
+      }
+
+      .nav-link {
+        color: white;
+        margin-left: 15px;
+      }
+
+      .hero {
+        min-height: 85vh;
+        display: flex;
+        align-items: center;
+        background:
+          linear-gradient(rgba(15, 40, 25, 0.65), rgba(15, 40, 25, 0.65)),
+          url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=85");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: clamp(42px, 7vw, 76px);
+        font-weight: bold;
+      }
+
+      .hero p {
+        font-size: 19px;
+        max-width: 650px;
+        margin: 20px auto 30px;
+      }
+
+      .btn-natureza {
+        background-color: var(--areia);
+        color: #263629;
+        padding: 13px 28px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        transition: 0.3s;
+      }
+
+      .btn-natureza:hover {
+        background-color: white;
+        transform: translateY(-3px);
+      }
+
+      .section {
+        padding: 85px 0;
+        scroll-margin-top: 85px;
+      }
+
+      .section-title {
+        color: var(--verde);
+        font-size: 38px;
+        margin-bottom: 15px;
+      }
+
+      .section-subtitle {
+        color: #718071;
+        margin-bottom: 40px;
+      }
+
+      .nature-card {
+        background: white;
+        border: none;
+        border-radius: 16px;
+        overflow: hidden;
+        height: 100%;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+        transition: 0.3s;
+      }
+
+      .nature-card:hover {
+        transform: translateY(-7px);
+      }
+
+      .nature-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .nature-card .card-body {
+        padding: 25px;
+      }
+
+      .nature-card h3 {
+        color: var(--verde);
+        font-size: 23px;
+      }
+
+      .biomas {
+        background-color: #e4e9dc;
+      }
+
+      .bioma-item {
+        background: white;
+        padding: 25px;
+        border-radius: 14px;
+        height: 100%;
+        border-left: 5px solid var(--verde-claro);
+      }
+
+      .preservacao {
+        background-color: var(--verde);
+        color: white;
+      }
+
+      .preservacao h2 {
+        color: var(--areia);
+      }
+
+      footer {
+        background-color: #172d20;
+        color: white;
+        padding: 30px 0;
+        text-align: center;
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          min-height: 75vh;
+        }
+
+        .nav-link {
+          margin-left: 0;
+          padding: 10px 0;
+        }
+
+        .section {
+          padding: 60px 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#inicio">Fauna & Flora</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">Início</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#fauna">Fauna</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#flora">Flora</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#biomas">Biomas</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#preservacao">Preservação</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- INÍCIO -->
+    <header class="hero" id="inicio">
+      <div class="container">
+        <h1>Fauna e Flora</h1>
+
+        <p>
+          Descubra a diversidade de animais e plantas que fazem do Brasil um dos
+          países mais ricos em biodiversidade.
+        </p>
+
+        <a href="#fauna" class="btn-natureza"> Explorar a natureza </a>
+      </div>
+    </header>
+
+    <!-- FAUNA -->
+    <section class="section" id="fauna">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Conheça a Fauna</h2>
+          <p class="section-subtitle">
+            A fauna representa o conjunto de espécies animais de uma determinada
+            região.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card nature-card">
+              <img
+                src="https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=800&q=80"
+                alt="Onça-pintada"
+              />
+              <div class="card-body">
+                <h3>Onça-pintada</h3>
+                <p>
+                  Maior felino das Américas, possui papel importante no
+                  equilíbrio dos ecossistemas.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card nature-card">
+              <img
+                src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+                alt="Arara"
+              />
+              <div class="card-body">
+                <h3>Arara-azul</h3>
+                <p>
+                  Ave conhecida por suas penas azuis e por viver em diferentes
+                  regiões brasileiras.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card nature-card">
+              <img
+                src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=800&q=80"
+                alt="Mico-leão-dourado"
+              />
+              <div class="card-body">
+                <h3>Mico-leão-dourado</h3>
+                <p>
+                  Pequeno primata brasileiro que depende da conservação das
+                  florestas para sobreviver.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLORA -->
+    <section class="section" id="flora">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Conheça a Flora</h2>
+          <p class="section-subtitle">
+            A flora reúne as espécies de plantas presentes em uma determinada
+            região.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card nature-card">
+              <img
+                src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80"
+                alt="Vitória-régia"
+              />
+              <div class="card-body">
+                <h3>Vitória-régia</h3>
+                <p>
+                  Planta aquática da região amazônica, conhecida por suas
+                  grandes folhas circulares.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card nature-card">
+              <img
+                src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=800&q=80"
+                alt="Ipê"
+              />
+              <div class="card-body">
+                <h3>Ipê</h3>
+                <p>
+                  Árvore muito conhecida pelas flores coloridas que aparecem em
+                  diferentes épocas do ano.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card nature-card">
+              <img
+                src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80"
+                alt="Bromélia"
+              />
+              <div class="card-body">
+                <h3>Bromélia</h3>
+                <p>
+                  Planta encontrada em diferentes ambientes, importante para a
+                  biodiversidade.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIOMAS -->
+    <section class="section biomas" id="biomas">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Os 6 biomas brasileiros</h2>
+          <p class="section-subtitle">
+            O Brasil possui seis grandes biomas, cada um com características
+            naturais próprias.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="bioma-item">
+              <h3>Amazônia</h3>
+              <p>
+                Possui grandes florestas, rios extensos e enorme diversidade de
+                espécies.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="bioma-item">
+              <h3>Cerrado</h3>
+              <p>
+                Apresenta árvores de troncos retorcidos, gramíneas e períodos de
+                seca.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="bioma-item">
+              <h3>Mata Atlântica</h3>
+              <p>
+                É uma floresta rica em biodiversidade, muito afetada pela
+                ocupação humana.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="bioma-item">
+              <h3>Caatinga</h3>
+              <p>
+                Bioma exclusivamente brasileiro, adaptado a longos períodos de
+                seca.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="bioma-item">
+              <h3>Pampa</h3>
+              <p>
+                Possui campos com vegetação rasteira, principalmente no Rio
+                Grande do Sul.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="bioma-item">
+              <h3>Pantanal</h3>
+              <p>
+                É uma das maiores planícies alagáveis do planeta e abriga muitas
+                espécies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESERVAÇÃO -->
+    <section class="section preservacao" id="preservacao">
+      <div class="container text-center">
+        <h2 class="section-title">Preservar é proteger a vida</h2>
+
+        <p class="mx-auto" style="max-width: 750px">
+          A preservação da fauna e da flora é essencial para manter o equilíbrio
+          ambiental. Atitudes como evitar o desmatamento, reduzir o lixo,
+          proteger os animais e conservar os recursos naturais fazem a
+          diferença.
+        </p>
+
+        <a href="#inicio" class="btn-natureza mt-3"> Voltar ao início </a>
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <div class="container">
+        <h3>Fauna & Flora</h3>
+        <p>Conhecer a natureza é o primeiro passo para protegê-la.</p>
+        <small>Projeto desenvolvido para o AppDay | 2026</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
